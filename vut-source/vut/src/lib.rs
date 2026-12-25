@@ -1,0 +1,24 @@
+//! Phần lõi không phụ thuộc Windows — `cargo test` chạy được trên mọi hệ điều hành.
+pub mod alias;
+pub mod arke;
+pub mod bytes;
+pub mod calc;
+pub mod config;
+pub mod dates;
+pub mod emoji;
+pub mod engine;
+pub mod everything;
+pub mod files;
+pub mod goz;
+pub mod i18n;
+pub mod layout;
+pub mod lunar;
+pub mod markdown;
+pub mod notes;
+pub mod rates;
+pub mod search;
+pub mod selection;
+pub mod store;
+pub mod teams;
+pub mod uninstall;
+pub mod units;

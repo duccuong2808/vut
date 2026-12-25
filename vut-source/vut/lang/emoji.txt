@@ -1,0 +1,513 @@
+# Ký tự | tên tiếng Anh, từ khoá | tên tiếng Việt, từ khoá
+😀|grinning face, smile happy|mặt cười, cười, vui
+😃|smiling face big eyes, happy|cười tươi, vui
+😄|smiling face smiling eyes, laugh|cười híp mắt, vui
+😁|beaming face, grin|cười nhe răng
+😆|grinning squinting face, laugh|cười tít mắt
+😅|grinning face with sweat, relief|cười toát mồ hôi, ngại
+🤣|rolling on the floor laughing, rofl lol|cười lăn lộn, cười bò
+😂|face with tears of joy, lol laugh|cười ra nước mắt, hài
+🙂|slightly smiling face|cười nhẹ
+🙃|upside-down face, sarcasm|mặt lộn ngược, mỉa
+😉|winking face, wink|nháy mắt
+😊|smiling face blush, happy|cười mỉm, ngượng
+😇|smiling face with halo, angel innocent|thiên thần, ngây thơ
+🥰|smiling face with hearts, love|cười yêu thương, thương
+😍|heart eyes, love|mắt trái tim, mê
+🤩|star-struck, wow|mắt sao, choáng ngợp
+😘|face blowing a kiss, kiss|hôn gió
+😗|kissing face|hôn
+😋|face savoring food, yum delicious|ngon, thèm
+😛|face with tongue|lè lưỡi
+😜|winking face with tongue, crazy|nháy mắt lè lưỡi, tinh nghịch
+🤪|zany face, crazy|mặt điên, khùng
+😝|squinting face with tongue|nhắm mắt lè lưỡi
+🤑|money-mouth face, rich|mắt tiền, giàu
+🤗|hugging face, hug|ôm
+🤭|face with hand over mouth, oops|che miệng, cười trộm
+🤫|shushing face, quiet secret|suỵt, im lặng
+🤔|thinking face, hmm|suy nghĩ, nghĩ ngợi
+🤐|zipper-mouth face, secret|kéo khoá miệng, bí mật
+🤨|face with raised eyebrow, suspicious|nhướn mày, nghi ngờ
+😐|neutral face, meh|mặt lạnh, bình thường
+😑|expressionless face|vô cảm
+😶|face without mouth, speechless|câm nín
+😏|smirking face, smirk|cười đểu, nhếch mép
+😒|unamused face|chán, không vui
+🙄|face with rolling eyes, eye roll|đảo mắt, chán
+😬|grimacing face, awkward|nhăn răng, ngượng
+😌|relieved face, calm|nhẹ nhõm
+😔|pensive face, sad|buồn, trầm ngâm
+😪|sleepy face|buồn ngủ
+🤤|drooling face|chảy nước miếng, thèm
+😴|sleeping face, zzz|ngủ
+😷|face with medical mask, sick|khẩu trang, ốm
+🤒|face with thermometer, fever sick|sốt, ốm
+🤕|face with head-bandage, hurt|bị thương, băng đầu
+🤢|nauseated face, sick|buồn nôn
+🤮|face vomiting, puke|nôn
+🤧|sneezing face, cold|hắt hơi, cảm cúm
+🥵|hot face, heat|nóng
+🥶|cold face, freezing|lạnh, rét
+🥴|woozy face, drunk|chóng mặt, say
+😵|dizzy face|choáng
+🤯|exploding head, mind blown|nổ não, sốc
+🤠|cowboy hat face|cao bồi
+🥳|partying face, party celebrate|tiệc tùng, ăn mừng
+😎|smiling face with sunglasses, cool|ngầu, kính râm
+🤓|nerd face, geek|mọt sách
+🧐|face with monocle|soi xét, kính lúp
+😕|confused face|bối rối
+😟|worried face|lo lắng
+🙁|slightly frowning face|hơi buồn
+😮|face with open mouth, surprised|há miệng, ngạc nhiên
+😯|hushed face|im bặt
+😲|astonished face, shocked|kinh ngạc
+😳|flushed face, embarrassed|đỏ mặt, ngượng
+🥺|pleading face, puppy eyes|năn nỉ, mắt cún
+😦|frowning face with open mouth|cau mày
+😨|fearful face, scared|sợ hãi
+😰|anxious face with sweat|lo âu, toát mồ hôi
+😥|sad but relieved face|buồn nhưng nhẹ lòng
+😢|crying face, sad tear|khóc, buồn
+😭|loudly crying face, sob|khóc to, khóc nức nở
+😱|face screaming in fear, scream|hét, hoảng sợ
+😖|confounded face|bối rối khổ sở
+😣|persevering face|cố chịu
+😞|disappointed face|thất vọng
+😓|downcast face with sweat|mệt mỏi
+😩|weary face, tired|mệt mỏi, kiệt sức
+😫|tired face|mệt, đuối
+🥱|yawning face, bored|ngáp, chán
+😤|face with steam from nose, angry|tức, hậm hực
+😡|pouting face, angry rage|giận dữ, tức điên
+😠|angry face|giận
+🤬|face with symbols on mouth, swear|chửi thề
+😈|smiling face with horns, devil|ác quỷ cười
+💀|skull, dead|đầu lâu, chết cười
+💩|pile of poo|phân, cục shit
+🤡|clown face|chú hề
+👻|ghost|ma
+👽|alien|người ngoài hành tinh
+🤖|robot|người máy, robot
+😺|grinning cat|mèo cười
+😻|smiling cat with heart eyes|mèo mê
+🙈|see-no-evil monkey|khỉ che mắt, ngại
+🙉|hear-no-evil monkey|khỉ bịt tai
+🙊|speak-no-evil monkey|khỉ bịt miệng
+❤️|red heart, heart, love|tim đỏ, tim, trái tim, yêu
+🧡|orange heart|tim cam
+💛|yellow heart|tim vàng
+💚|green heart|tim xanh lá
+💙|blue heart|tim xanh dương
+💜|purple heart|tim tím
+🖤|black heart|tim đen
+🤍|white heart|tim trắng
+🤎|brown heart|tim nâu
+💔|broken heart|tim vỡ, thất tình
+❣️|heart exclamation|tim chấm than
+💕|two hearts, love|hai trái tim
+💖|sparkling heart|tim lấp lánh
+💗|growing heart|tim lớn dần
+💘|heart with arrow, cupid|tim trúng tên
+💝|heart with ribbon, gift|tim nơ, quà
+💯|hundred points, 100 perfect|100 điểm, tuyệt đối
+💢|anger symbol|tức giận
+💥|collision, boom|nổ, bùm
+💫|dizzy star|choáng, sao xoay
+💦|sweat droplets, water|giọt nước
+💨|dashing away, fast|chạy nhanh, vụt
+💬|speech balloon, chat|bong bóng chat, nói
+💭|thought balloon|suy nghĩ
+💤|zzz sleep|ngủ
+👋|waving hand, hello bye|vẫy tay, chào
+🤚|raised back of hand|giơ tay
+✋|raised hand, stop high five|giơ tay, dừng
+🖐️|hand with fingers splayed|xoè tay
+👌|ok hand, okay|ok, được
+🤌|pinched fingers|chụm ngón tay
+🤏|pinching hand, small|một chút
+✌️|victory hand, peace|chiến thắng, hoà bình
+🤞|crossed fingers, luck|bắt chéo ngón, cầu may
+🤟|love-you gesture|yêu bạn
+🤘|sign of the horns, rock|rock
+🤙|call me hand|gọi điện
+👈|backhand index pointing left|chỉ trái
+👉|backhand index pointing right|chỉ phải
+👆|backhand index pointing up|chỉ lên
+👇|backhand index pointing down|chỉ xuống
+☝️|index pointing up|chỉ lên, một
+👍|thumbs up, like yes good|like, tốt, đồng ý
+👎|thumbs down, dislike no|không thích, dở
+✊|raised fist|nắm tay
+👊|oncoming fist, punch|đấm
+👏|clapping hands, applause|vỗ tay
+🙌|raising hands, celebrate hooray|giơ hai tay, hoan hô
+👐|open hands|mở tay
+🤲|palms up together|chắp tay xin
+🤝|handshake, deal|bắt tay, thoả thuận
+🙏|folded hands, please thanks pray|cảm ơn, làm ơn, cầu nguyện
+✍️|writing hand|viết
+💪|flexed biceps, strong|cơ bắp, mạnh, cố lên
+👀|eyes, look|mắt, nhìn
+👁️|eye|mắt
+👄|mouth, lips|môi
+🧠|brain, smart|não, thông minh
+👶|baby|em bé
+🧒|child|trẻ em
+👦|boy|bé trai
+👧|girl|bé gái
+🧑|person|người
+👨|man|đàn ông
+👩|woman|phụ nữ
+👴|old man|ông
+👵|old woman|bà
+🙋|person raising hand|giơ tay hỏi
+🤷|person shrugging, dunno|nhún vai, không biết
+🤦|person facepalming|che mặt, bó tay
+🙇|person bowing, sorry|cúi đầu, xin lỗi
+💁|person tipping hand|trợ giúp
+🙆|person gesturing ok|đồng ý
+🙅|person gesturing no|không được
+🧑‍💻|technologist, coder developer|lập trình viên, dân code
+👨‍👩‍👧|family|gia đình
+💑|couple with heart|cặp đôi
+🐶|dog face, puppy|chó, cún
+🐱|cat face, kitten|mèo
+🐭|mouse face|chuột
+🐹|hamster|chuột hamster
+🐰|rabbit face, bunny|thỏ
+🦊|fox|cáo
+🐻|bear|gấu
+🐼|panda|gấu trúc
+🐨|koala|gấu túi
+🐯|tiger face|hổ, cọp
+🦁|lion|sư tử
+🐮|cow face|bò
+🐷|pig face|lợn, heo
+🐸|frog|ếch
+🐵|monkey face|khỉ
+🐔|chicken|gà
+🐧|penguin|chim cánh cụt
+🐦|bird|chim
+🦆|duck|vịt
+🦉|owl|cú
+🐴|horse face|ngựa
+🦄|unicorn|kỳ lân
+🐝|honeybee, bee|ong
+🦋|butterfly|bướm
+🐌|snail, slow|ốc sên, chậm
+🐞|lady beetle|bọ rùa
+🐢|turtle, slow|rùa
+🐍|snake|rắn
+🐲|dragon face|rồng
+🐉|dragon|rồng
+🐟|fish|cá
+🐠|tropical fish|cá cảnh
+🐬|dolphin|cá heo
+🐳|spouting whale|cá voi
+🦈|shark|cá mập
+🐙|octopus|bạch tuộc
+🦀|crab|cua
+🦐|shrimp|tôm
+🌸|cherry blossom|hoa anh đào, hoa đào
+🌹|rose|hoa hồng
+🌻|sunflower|hoa hướng dương
+🌼|blossom|hoa
+🌷|tulip|hoa tulip
+🌱|seedling, sprout|mầm cây
+🌲|evergreen tree|cây thông
+🌳|deciduous tree|cây
+🌴|palm tree|cây dừa
+🌵|cactus|xương rồng
+🍀|four leaf clover, luck|cỏ bốn lá, may mắn
+🍁|maple leaf, autumn|lá phong, mùa thu
+🍂|fallen leaf|lá rụng
+🌍|globe europe africa, world earth|trái đất, thế giới
+🌏|globe asia, world earth|trái đất, châu á
+🌙|crescent moon, night|trăng lưỡi liềm, đêm
+🌕|full moon|trăng tròn, rằm
+⭐|star|ngôi sao
+🌟|glowing star|sao sáng
+✨|sparkles, magic|lấp lánh
+⚡|high voltage, lightning|sét, điện
+🔥|fire, hot lit|lửa, cháy, nóng
+🌈|rainbow|cầu vồng
+☀️|sun, sunny|mặt trời, nắng
+⛅|sun behind cloud|nắng có mây
+☁️|cloud|mây
+🌧️|cloud with rain|mưa
+⛈️|cloud with lightning and rain, storm|giông bão
+❄️|snowflake, cold|bông tuyết, lạnh
+☃️|snowman|người tuyết
+🌊|water wave, sea|sóng biển
+💧|droplet, water|giọt nước
+☔|umbrella with rain drops|ô mưa
+🍏|green apple|táo xanh
+🍎|red apple|táo đỏ
+🍐|pear|lê
+🍊|tangerine, orange|quýt, cam
+🍋|lemon|chanh
+🍌|banana|chuối
+🍉|watermelon|dưa hấu
+🍇|grapes|nho
+🍓|strawberry|dâu tây
+🥭|mango|xoài
+🍍|pineapple|dứa, thơm
+🥥|coconut|dừa
+🥑|avocado|bơ
+🍅|tomato|cà chua
+🌶️|hot pepper, chili spicy|ớt, cay
+🌽|ear of corn|ngô, bắp
+🥕|carrot|cà rốt
+🥔|potato|khoai tây
+🍞|bread|bánh mì
+🥖|baguette bread|bánh mì que
+🥐|croissant|bánh sừng bò
+🧀|cheese|phô mai
+🥚|egg|trứng
+🍳|cooking egg, fried|trứng ốp
+🥓|bacon|thịt xông khói
+🍗|poultry leg, chicken|đùi gà
+🍖|meat on bone|thịt
+🍔|hamburger, burger|bánh kẹp, hamburger
+🍟|french fries|khoai tây chiên
+🍕|pizza|pizza
+🌭|hot dog|xúc xích
+🥪|sandwich|bánh sandwich
+🌮|taco|taco
+🍜|steaming bowl, noodles pho ramen|phở, bún, mì
+🍲|pot of food, hotpot|lẩu
+🍛|curry rice|cơm cà ri
+🍚|cooked rice|cơm
+🍙|rice ball|cơm nắm
+🍣|sushi|sushi
+🍤|fried shrimp|tôm chiên
+🥟|dumpling|bánh bao, há cảo
+🥮|moon cake|bánh trung thu
+🍦|soft ice cream|kem ốc quế
+🍨|ice cream|kem
+🍰|shortcake, cake|bánh ngọt
+🎂|birthday cake|bánh sinh nhật
+🍩|doughnut|bánh donut
+🍪|cookie|bánh quy
+🍫|chocolate bar|sô cô la
+🍬|candy|kẹo
+🍿|popcorn|bỏng ngô
+☕|hot beverage, coffee tea|cà phê, trà nóng
+🍵|teacup without handle, green tea|trà
+🧋|bubble tea, boba|trà sữa
+🥤|cup with straw, soda|nước ngọt
+🍺|beer mug|bia
+🍻|clinking beer mugs, cheers|cụng ly, dô
+🍷|wine glass|rượu vang
+🥂|clinking glasses, toast|chạm ly
+🍸|cocktail glass|cocktail
+🍾|bottle with popping cork, champagne|sâm panh
+⚽|soccer ball, football|bóng đá
+🏀|basketball|bóng rổ
+🏐|volleyball|bóng chuyền
+🎾|tennis|quần vợt
+🏸|badminton|cầu lông
+🏓|ping pong|bóng bàn
+🏆|trophy, winner|cúp, vô địch
+🥇|first place medal, gold|huy chương vàng
+🥈|second place medal, silver|huy chương bạc
+🥉|third place medal, bronze|huy chương đồng
+🎮|video game, controller|trò chơi, game
+🎲|game die, dice|xúc xắc
+🎯|direct hit, target|trúng đích, mục tiêu
+🎵|musical note, music|nốt nhạc, âm nhạc
+🎶|musical notes|nhạc
+🎤|microphone, karaoke|micro, karaoke
+🎧|headphone|tai nghe
+🎸|guitar|đàn ghi ta
+🎬|clapper board, movie|phim, quay phim
+🎨|artist palette, art paint|bảng màu, vẽ
+📷|camera, photo|máy ảnh, chụp ảnh
+🎉|party popper, celebrate tada|chúc mừng, ăn mừng
+🎊|confetti ball|hoa giấy
+🎁|wrapped gift, present|quà, quà tặng
+🎈|balloon|bóng bay
+🧧|red envelope, lucky money|lì xì, bao lì xì
+🏮|red paper lantern|đèn lồng
+🎆|fireworks|pháo hoa
+🎇|sparkler|pháo bông
+🎄|christmas tree|cây thông noel, giáng sinh
+🎃|jack-o-lantern, halloween|bí ngô
+🚗|automobile, car|ô tô, xe hơi
+🚕|taxi|taxi
+🚌|bus|xe buýt
+🏍️|motorcycle|xe máy, mô tô
+🛵|motor scooter|xe tay ga
+🚲|bicycle, bike|xe đạp
+🚆|train|tàu hoả
+✈️|airplane, flight|máy bay
+🚀|rocket, launch|tên lửa, phóng
+🚢|ship|tàu thuỷ
+⛵|sailboat|thuyền buồm
+🏠|house, home|nhà
+🏢|office building|toà nhà, văn phòng
+🏫|school|trường học
+🏥|hospital|bệnh viện
+🏖️|beach with umbrella|bãi biển
+⛰️|mountain|núi
+🗻|mount fuji|núi phú sĩ
+⌚|watch|đồng hồ đeo tay
+📱|mobile phone|điện thoại
+💻|laptop, computer|máy tính, laptop
+🖥️|desktop computer|máy tính bàn
+⌨️|keyboard|bàn phím
+🖱️|computer mouse|chuột máy tính
+🖨️|printer|máy in
+💾|floppy disk, save|đĩa mềm, lưu
+💿|optical disk|đĩa cd
+🔋|battery|pin
+🔌|electric plug|phích cắm
+💡|light bulb, idea|bóng đèn, ý tưởng
+🔦|flashlight|đèn pin
+📚|books|sách
+📖|open book, read|sách mở, đọc
+📝|memo, note|ghi chú, ghi nhớ
+✏️|pencil|bút chì
+🖊️|pen|bút
+📌|pushpin, pin|ghim
+📎|paperclip|kẹp giấy
+✂️|scissors, cut|kéo, cắt
+📁|file folder|thư mục
+📂|open file folder|thư mục mở
+📅|calendar, date|lịch
+📆|tear-off calendar|lịch xé
+🗓️|spiral calendar|lịch
+📊|bar chart|biểu đồ cột
+📈|chart increasing, growth|biểu đồ tăng
+📉|chart decreasing|biểu đồ giảm
+📋|clipboard|bảng kẹp
+📦|package, box|hộp, gói hàng
+📧|e-mail|email, thư điện tử
+✉️|envelope, letter|phong bì, thư
+📞|telephone receiver, call|điện thoại, gọi
+🔒|locked, lock|khoá
+🔓|unlocked|mở khoá
+🔑|key|chìa khoá
+🔨|hammer|búa
+🔧|wrench, tool|cờ lê, sửa
+⚙️|gear, settings|bánh răng, cài đặt
+🧰|toolbox|hộp đồ nghề
+💰|money bag|túi tiền
+💵|dollar banknote, money|tiền đô
+💸|money with wings, spend|tiêu tiền
+💳|credit card|thẻ tín dụng
+💎|gem stone, diamond|kim cương
+⏰|alarm clock|đồng hồ báo thức
+⏳|hourglass, wait|đồng hồ cát, chờ
+⌛|hourglass done|hết giờ
+🔔|bell, notification|chuông, thông báo
+🔕|bell with slash, mute|tắt chuông
+📣|megaphone, announce|loa, thông báo
+🔍|magnifying glass, search|kính lúp, tìm
+🛒|shopping cart|giỏ hàng, mua sắm
+🎓|graduation cap|tốt nghiệp
+👑|crown, king|vương miện, vua
+👓|glasses|kính
+💍|ring|nhẫn
+👕|t-shirt|áo phông
+👗|dress|váy
+👟|running shoe, sneaker|giày thể thao
+✅|check mark button, done yes|xong, đã làm, đúng
+☑️|check box with check|ô đã chọn
+✔️|check mark|dấu tích
+❌|cross mark, no wrong|sai, không, huỷ
+❎|cross mark button|nút x
+❓|question mark|dấu hỏi
+❗|exclamation mark|dấu chấm than
+⚠️|warning|cảnh báo
+⛔|no entry|cấm vào
+🚫|prohibited|cấm
+♻️|recycling symbol|tái chế
+🆗|ok button|nút ok
+🆕|new button|mới
+🆓|free button|miễn phí
+🔴|red circle|chấm đỏ
+🟠|orange circle|chấm cam
+🟡|yellow circle|chấm vàng
+🟢|green circle|chấm xanh lá
+🔵|blue circle|chấm xanh dương
+🟣|purple circle|chấm tím
+⚫|black circle|chấm đen
+⚪|white circle|chấm trắng
+🇻🇳|flag vietnam|cờ việt nam
+🇺🇸|flag united states|cờ mỹ
+🇬🇧|flag united kingdom|cờ anh
+🇯🇵|flag japan|cờ nhật
+🇰🇷|flag south korea|cờ hàn quốc
+🇨🇳|flag china|cờ trung quốc
+🇫🇷|flag france|cờ pháp
+🇩🇪|flag germany|cờ đức
+🏁|chequered flag, finish|cờ đích, về đích
+🚩|triangular flag|cờ đỏ
+→|right arrow|mũi tên phải
+←|left arrow|mũi tên trái
+↑|up arrow|mũi tên lên
+↓|down arrow|mũi tên xuống
+↔|left right arrow|mũi tên hai chiều
+⇒|rightwards double arrow, implies|suy ra
+⇔|left right double arrow, iff|tương đương
+↵|return enter|xuống dòng, enter
+⌘|command key, cmd|phím command
+⇧|shift key|phím shift
+⌥|option key, alt|phím option
+⌫|backspace, delete|xoá lùi
+✓|check mark plain|dấu tích
+✗|ballot x|dấu x
+•|bullet|chấm đầu dòng
+·|middle dot, interpunct|chấm giữa
+…|ellipsis, dots|ba chấm
+—|em dash|gạch dài
+–|en dash|gạch ngắn
+«|left guillemet, quote|ngoặc kép trái
+»|right guillemet, quote|ngoặc kép phải
+“|left double quotation mark|ngoặc kép mở
+”|right double quotation mark|ngoặc kép đóng
+‘|left single quotation mark|nháy đơn mở
+’|right single quotation mark, apostrophe|nháy đơn đóng
+°|degree|độ
+±|plus minus|cộng trừ
+×|multiplication sign, times|dấu nhân
+÷|division sign|dấu chia
+≈|almost equal, approximately|xấp xỉ
+≠|not equal|khác, không bằng
+≤|less than or equal|nhỏ hơn hoặc bằng
+≥|greater than or equal|lớn hơn hoặc bằng
+∞|infinity|vô cực
+√|square root|căn bậc hai
+∑|sum, sigma|tổng
+π|pi|số pi
+∆|delta, increment|delta
+µ|micro|micro
+²|superscript two, squared|mũ hai, bình phương
+³|superscript three, cubed|mũ ba, lập phương
+½|one half|một phần hai
+¼|one quarter|một phần tư
+‰|per mille|phần nghìn
+€|euro|euro
+£|pound sterling|bảng anh
+¥|yen yuan|yên, nhân dân tệ
+₫|dong vnd|đồng, việt nam đồng
+₩|won|won hàn quốc
+₿|bitcoin|bitcoin
+©|copyright|bản quyền
+®|registered|đã đăng ký
+™|trade mark, tm|nhãn hiệu
+§|section sign|ký hiệu điều khoản
+¶|pilcrow, paragraph|đoạn văn
+†|dagger|chữ thập
+№|numero sign, number|số
+★|black star|ngôi sao đặc
+☆|white star|ngôi sao rỗng
+♥|heart suit|trái tim
+♪|eighth note, music|nốt nhạc
+☐|ballot box, checkbox|ô vuông, ô trống
+☑|ballot box with check|ô đã đánh dấu
+░|light shade|bóng nhạt
+█|full block|khối đặc

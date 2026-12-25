@@ -1,0 +1,4 @@
+# Bản build của cargo
+target/
+# Bản giải nén gốc, đã lưu nguyên vẹn trong commit đầu tiên
+vut-source/vut.orig/
