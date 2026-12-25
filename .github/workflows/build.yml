@@ -49,7 +49,7 @@ jobs:
           New-Item -ItemType Directory dist | Out-Null
           Copy-Item target/release/vut.exe "dist/$name.exe"
           $hash = (Get-FileHash "dist/$name.exe" -Algorithm SHA256).Hash.ToLower()
-          "$hash  $name.exe" | Set-Content "dist/$name.exe.sha256"
+          "$hash  $name.exe`n" | Set-Content "dist/$name.exe.sha256" -NoNewline
           Get-ChildItem dist | Format-Table Name, Length
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
