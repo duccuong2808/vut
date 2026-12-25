@@ -20,6 +20,15 @@ Viết bằng Rust + Win32 + Direct2D, chạy trên Windows 10/11. Một file `.
 
 Kết nối mạng duy nhất của Vụt là lấy tỷ giá khi bạn đổi tiền.
 
+## Nên dùng kèm: Arke
+
+[Arke](https://github.com/Koimsurai/Arke) là trình quản lý file mã nguồn mở (AGPL-3.0) cho Windows, cũng viết bằng Rust. Nên dùng để thay File Explorer: nhanh, có tab, chia đôi khung và xem trước file.
+
+Arke có sẵn chỉ mục file của cả máy. Khi Arke đang chạy, nhóm **Tệp** của Vụt tự tìm được trên toàn máy, không cần chỉnh gì thêm.
+
+- Dùng bản cài đặt (`arke-setup.exe`); Vụt chưa hỗ trợ bản portable.
+- Chỉ tải từ [GitHub Releases của Arke](https://github.com/Koimsurai/Arke/releases). Tác giả Arke cảnh báo có trang giả mạo phát tán mã độc.
+
 ## Build và cài đặt
 
 Cần Windows, Rust và VS Build Tools (có Windows SDK). Chạy trong PowerShell:
