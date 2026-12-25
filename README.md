@@ -1,8 +1,10 @@
 # Vụt
 
-Launcher native cho Windows 10/11, viết bằng Rust + Win32 + Direct2D. Một file `.exe` khoảng 1 MB, không webview, không runtime, không telemetry.
+Native launcher tương tự Raycast, Tinycast, dành cho Windows.
 
-Nhấn `Alt+Space` ở bất kỳ đâu, gõ thứ bạn cần, nhấn `Enter`.
+Nhấn `Alt+Space` ở bất kỳ đâu, gõ thứ bạn cần, nhấn `Enter`: mở ứng dụng, tìm file, xem lại clipboard, tính toán, quản lý cửa sổ, ghi chú.
+
+Viết bằng Rust + Win32 + Direct2D, chạy trên Windows 10/11. Một file `.exe` khoảng 1 MB, không webview, không runtime, không telemetry.
 
 ## Tính năng
 
